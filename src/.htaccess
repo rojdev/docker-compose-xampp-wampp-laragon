@@ -1,0 +1,24 @@
+# Doxamp - .htaccess configuration
+
+# Enable mod_rewrite for friendly URLs
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Add your custom rewrite rules here if needed
+</IfModule>
+
+# Enable directory listing (like XAMPP) when no index file is present
+Options +Indexes +FollowSymLinks
+
+# Custom formatting for directory listings
+<IfModule mod_autoindex.c>
+    IndexOptions FancyIndexing HTMLTable VersionSort NameWidth=* FoldersFirst Charset=UTF-8
+</IfModule>
+
+# Set default charset to UTF-8
+AddDefaultCharset UTF-8
+
+# Prevent directory traversal for sensitive configuration files if they exist
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

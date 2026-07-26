@@ -17,6 +17,7 @@ Doxamp is a **simple Docker LAMP stack** configured for the love of the game. It
 - **512MB Upload Limit**: Pre-configured `upload_max_filesize`, `memory_limit`, and `post_max_size` set to easily handle large files and databases.
 - **Hot-Reloading / Volumed Source**: Just place your project files inside the `src/` directory, and you are ready to go.
 - **Enabled Apache rewrite**: rewrite module (`a2enmod rewrite`) is enabled by default.
+- **AllowOverride All enabled**: `.htaccess` files are fully supported out-of-the-box, allowing you to configure custom routing, headers, and directory listing settings.
 
 ### How to Use
 1. Clone this repository or copy its files.
@@ -43,6 +44,7 @@ Doxamp es un **stack Docker LAMP simple** diseñado por el amor al arte. Proporc
 - **Límite de Subida de 512MB**: Configuración optimizada de subida de archivos, límite de memoria y post data a 512MB.
 - **Código Enlazado (Volumes)**: Simplemente arrastra tus archivos y carpetas de proyecto dentro del directorio `src/` y los cambios se verán al instante.
 - **Módulo Rewrite de Apache Habilitado**: Módulo de reescritura (`a2enmod rewrite`) habilitado por defecto para facilitar el enrutamiento.
+- **AllowOverride All habilitado**: Los archivos `.htaccess` son totalmente compatibles desde el primer momento, permitiendo configurar reglas de reescritura, cabeceras personalizadas y visualización de directorios.
 
 ### Instrucciones de Uso
 1. Clona este repositorio o copia sus archivos.
